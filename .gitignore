@@ -1,0 +1,8 @@
+node_modules
+.nuxt
+.output
+.env
+.DS_Store
+# Uploaded CMS media
+public/uploads/*
+!public/uploads/.gitkeep
